@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* password policies */
+.password-policies>div {
+    margin: 10px 10px;
+    font-weight: 600;
+    color: red;
+}
+
+.password-policies>div.success {
+    color: darkgreen;
+}

@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+.bg-custom {
+  background-image: url('assets/img/pastel-aesthetic-background-Graphics-30684243-1.jpg');
+
+  /* Ensure the container fills the viewport */
+  height: 100vh;
+  width: 100%;
+
+  /* Make the background image responsive */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: repeat-y;
+}
+
+.jodit-container {
+  --jd-color-border: #515139;
+  --jd-color-panel: #F7FFAD;
+  --jd-color-icon: #000000;
+}
+
+.active>.page-link,
+.page-link.active {
+  background-color: rgba(225, 193, 7, 1);
+  border-color: rgb(119, 101, 0);
+}
+
+.card-bg1 {
+  background-image: url("assets/img/card-bg.jpg");
+  width: 100%;
+  /* Make the background image responsive */
+  background-size: contain;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: repeat-y;
+  color: #000000;
+}
+
+.card-bg2 {
+  background-image: url("assets/img/card-bg.webp");
+  /* Make the background image responsive */
+  background-attachment: fixed;
+  color: #000000;
+}
